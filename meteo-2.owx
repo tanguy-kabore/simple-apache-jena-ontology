@@ -1,0 +1,807 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/ontometeo"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/ontometeo">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="onto" IRI="http://www.semanticweb.org/ontometeo#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AlerteInondation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ForteChaleur"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SaisonDesPluies"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#localite"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#mesure"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#necessiteEvacuation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#phenomene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#station"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#affecte"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#caracterise"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#caracterisePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#contient"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#effectue"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#estEffectuePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#estObservePar"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#observe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#seSitueDans"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#aRisqueInondation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#date"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#evacuation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#intensite"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#mois"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nom"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#region"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#type"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#valeur"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#bobo_dioulasso"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#dori"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ouagadougou"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#precipitation_bobo_2025"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#station_bobo"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#station_dori"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#station_ouaga"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#AlerteInondation"/>
+        <Class IRI="#phenomene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ForteChaleur"/>
+        <Class IRI="#phenomene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SaisonDesPluies"/>
+        <Class IRI="#phenomene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#necessiteEvacuation"/>
+        <Class IRI="#localite"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#localite"/>
+        <NamedIndividual IRI="#bobo_dioulasso"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#localite"/>
+        <NamedIndividual IRI="#dori"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#localite"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#necessiteEvacuation"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#mesure"/>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#mesure"/>
+        <NamedIndividual IRI="#precipitation_bobo_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#AlerteInondation"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#phenomene"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#station"/>
+        <NamedIndividual IRI="#station_bobo"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#station"/>
+        <NamedIndividual IRI="#station_dori"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#station"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#mesure"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#phenomene"/>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ForteChaleur"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#phenomene"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contient"/>
+        <NamedIndividual IRI="#bobo_dioulasso"/>
+        <NamedIndividual IRI="#station_bobo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contient"/>
+        <NamedIndividual IRI="#dori"/>
+        <NamedIndividual IRI="#station_dori"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#contient"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#caracterise"/>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#estEffectuePar"/>
+        <NamedIndividual IRI="#precipitation_bobo_2025"/>
+        <NamedIndividual IRI="#station_bobo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#caracterisePar"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#estObservePar"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#observe"/>
+        <NamedIndividual IRI="#station_bobo"/>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#seSitueDans"/>
+        <NamedIndividual IRI="#station_bobo"/>
+        <NamedIndividual IRI="#bobo_dioulasso"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#seSitueDans"/>
+        <NamedIndividual IRI="#station_dori"/>
+        <NamedIndividual IRI="#dori"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#effectue"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#effectue"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#observe"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#observe"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#seSitueDans"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#caracterise"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#estEffectuePar"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#estObservePar"/>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+        <NamedIndividual IRI="#station_bobo"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#affecte"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#caracterisePar"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#estObservePar"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom"/>
+        <NamedIndividual IRI="#bobo_dioulasso"/>
+        <Literal>Bobo-Dioulasso</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#region"/>
+        <NamedIndividual IRI="#bobo_dioulasso"/>
+        <Literal>Hauts-Bassins</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom"/>
+        <NamedIndividual IRI="#dori"/>
+        <Literal>Dori</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#region"/>
+        <NamedIndividual IRI="#dori"/>
+        <Literal>Sahel</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#aRisqueInondation"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+        <Literal>Ouagadougou</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#region"/>
+        <NamedIndividual IRI="#ouagadougou"/>
+        <Literal>Centre</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#type"/>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+        <Literal>precipitation</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#valeur"/>
+        <NamedIndividual IRI="#pluie_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">60.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#precipitation_bobo_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2025-07-15T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#type"/>
+        <NamedIndividual IRI="#precipitation_bobo_2025"/>
+        <Literal>precipitation</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#valeur"/>
+        <NamedIndividual IRI="#precipitation_bobo_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">45.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2025-07-15T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#intensite"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">25</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#type"/>
+        <NamedIndividual IRI="#precipitation_ouaga_2025"/>
+        <Literal>precipitation</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom"/>
+        <NamedIndividual IRI="#station_bobo"/>
+        <Literal>Station Bobo-Dioulasso</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom"/>
+        <NamedIndividual IRI="#station_dori"/>
+        <Literal>Station Dori</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nom"/>
+        <NamedIndividual IRI="#station_ouaga"/>
+        <Literal>Station Ouagadougou</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2025-07-15T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#mois"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#type"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+        <Literal>temperature</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#valeur"/>
+        <NamedIndividual IRI="#temp_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#float">36.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2025-04-10T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#intensite"/>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">38</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#type"/>
+        <NamedIndividual IRI="#temperature_bobo_2025"/>
+        <Literal>temperature</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2025-07-15T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#intensite"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">80</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#mois"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#type"/>
+        <NamedIndividual IRI="#temperature_ouaga_2025"/>
+        <Literal>temperature</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#estEffectuePar"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#caracterise"/>
+        <ObjectProperty IRI="#caracterisePar"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#contient"/>
+        <ObjectProperty IRI="#seSitueDans"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#estObservePar"/>
+        <ObjectProperty IRI="#observe"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#affecte"/>
+        <Class IRI="#phenomene"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#caracterise"/>
+        <Class IRI="#mesure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#caracterisePar"/>
+        <Class IRI="#phenomene"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#contient"/>
+        <Class IRI="#localite"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#effectue"/>
+        <Class IRI="#station"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#estEffectuePar"/>
+        <Class IRI="#mesure"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#estObservePar"/>
+        <Class IRI="#phenomene"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#observe"/>
+        <Class IRI="#station"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#seSitueDans"/>
+        <Class IRI="#station"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#affecte"/>
+        <Class IRI="#localite"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#caracterise"/>
+        <Class IRI="#phenomene"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#caracterisePar"/>
+        <Class IRI="#mesure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#contient"/>
+        <Class IRI="#station"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#effectue"/>
+        <Class IRI="#mesure"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#estEffectuePar"/>
+        <Class IRI="#station"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#estObservePar"/>
+        <Class IRI="#station"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#observe"/>
+        <Class IRI="#phenomene"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#seSitueDans"/>
+        <Class IRI="#localite"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#aRisqueInondation"/>
+        <Class IRI="#localite"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#date"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#intensite"/>
+        <Class IRI="#phenomene"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#mois"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nom"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#region"/>
+        <Class IRI="#localite"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#type"/>
+        <Class abbreviatedIRI="owl:Thing"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#valeur"/>
+        <Class IRI="#mesure"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#aRisqueInondation"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#date"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#intensite"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#mois"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nom"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#region"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#type"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#valeur"/>
+        <Datatype abbreviatedIRI="xsd:float"/>
+    </DataPropertyRange>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>S3</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#localite"/>
+                <Variable IRI="l"/>
+            </ClassAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#aRisqueInondation"/>
+                <Variable IRI="l"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+            </DataPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#mesure"/>
+                <Variable IRI="m"/>
+            </ClassAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#type"/>
+                <Variable IRI="m"/>
+                <Literal>precipitation</Literal>
+            </DataPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#valeur"/>
+                <Variable IRI="m"/>
+                <Variable IRI="v"/>
+            </DataPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#station"/>
+                <Variable IRI="s"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#effectue"/>
+                <Variable IRI="s"/>
+                <Variable IRI="m"/>
+            </ObjectPropertyAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#seSitueDans"/>
+                <Variable IRI="s"/>
+                <Variable IRI="l"/>
+            </ObjectPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#greaterThan">
+                <Variable IRI="v"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">50.0</Literal>
+            </BuiltInAtom>
+            <ClassAtom>
+                <Class IRI="#phenomene"/>
+                <Variable IRI="p"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#caracterisePar"/>
+                <Variable IRI="p"/>
+                <Variable IRI="m"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="#AlerteInondation"/>
+                <Variable IRI="p"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#necessiteEvacuation"/>
+                <Variable IRI="l"/>
+            </ClassAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>S1</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#mesure"/>
+                <Variable IRI="m"/>
+            </ClassAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#type"/>
+                <Variable IRI="m"/>
+                <Literal>temperature</Literal>
+            </DataPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#valeur"/>
+                <Variable IRI="m"/>
+                <Variable IRI="v"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#greaterThan">
+                <Variable IRI="v"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">35.0</Literal>
+            </BuiltInAtom>
+            <ClassAtom>
+                <Class IRI="#station"/>
+                <Variable IRI="s"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#effectue"/>
+                <Variable IRI="s"/>
+                <Variable IRI="m"/>
+            </ObjectPropertyAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#seSitueDans"/>
+                <Variable IRI="s"/>
+                <Variable IRI="l"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#phenomene"/>
+                <Variable IRI="p"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#caracterisePar"/>
+                <Variable IRI="p"/>
+                <Variable IRI="m"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="#ForteChaleur"/>
+                <Variable IRI="p"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#affecte"/>
+                <Variable IRI="p"/>
+                <Variable IRI="l"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>S2</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#mesure"/>
+                <Variable IRI="m"/>
+            </ClassAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#mois"/>
+                <Variable IRI="m"/>
+                <Variable IRI="x"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual">
+                <Variable IRI="x"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">6</Literal>
+            </BuiltInAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#lessThanOrEqual">
+                <Variable IRI="x"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">9</Literal>
+            </BuiltInAtom>
+            <ClassAtom>
+                <Class IRI="#phenomene"/>
+                <Variable IRI="p"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#caracterisePar"/>
+                <Variable IRI="p"/>
+                <Variable IRI="m"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ClassAtom>
+                <Class IRI="#SaisonDesPluies"/>
+                <Variable IRI="p"/>
+            </ClassAtom>
+        </Head>
+    </DLSafeRule>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
